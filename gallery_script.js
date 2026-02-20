@@ -1,0 +1,5 @@
+const imagegallery=[
+"link"
+"link"
+
+]
