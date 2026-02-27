@@ -1,5 +1,5 @@
 .home-page{
-    background-color:rgb(237, 114, 225) ;
+    background-color:rgb(67, 67, 231) ;
 }
 
 body{
@@ -28,7 +28,7 @@ font-family: cursive ;
 }
 
 .facts-page{
-    background-color:pink;
+    background-color: rgb(153, 63, 237);
 }
 .facts-content-div{
     margin: left 5px;
@@ -43,7 +43,7 @@ font-family: cursive ;
 }
 .gallery-content button{
     border-radius:30% ;
-    pading:1%;
+    padding:1%;
     background-color: aqua;
     border-color: aquamarine;
     border:none ;
@@ -51,4 +51,8 @@ font-family: cursive ;
     font-weight:bold ;
     font-size:x-large ;
     height:1% ;
+}
+
+.gallery-page{ 
+    background-color: darkmagenta;
 }
